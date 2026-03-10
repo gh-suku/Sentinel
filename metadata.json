@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI: Web Security & Architecture Analyzer",
+  "description": "An AI-powered system to detect API key leakage, insecure configurations, slow queries, and scalability bottlenecks in web applications.",
+  "requestFramePermissions": []
+}
